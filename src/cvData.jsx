@@ -32,7 +32,7 @@ machine learning for real-world problem solving, and exploring deployment. `,
   ],
   experience: [
     {
-      role: "Assistant Professor / Lecturer (CSE)", // Implied title based on duties
+      role: "Assistant Professor (CSE)", // Implied title based on duties
       company: "Lovely Professional University, Punjab",
       date: "July 2023 - Present",
       details: [
@@ -42,7 +42,7 @@ machine learning for real-world problem solving, and exploring deployment. `,
       ]
     },
     {
-      role: "Lecturer",
+      role: "Assistant Professor (CSE)",
       company: "IEC University Baddi, Himachal Pradesh",
       date: "October 2022 - July 2023",
       details: [
